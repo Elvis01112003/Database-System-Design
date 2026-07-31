@@ -22,6 +22,7 @@ This repository contains documentation and concepts related to **Database Manage
 - Dimension Table
 - Star Schema
 - Snowflake Schema
+- ACID Properties in DBMS
 
 ## 🎯 Purpose
 
@@ -46,6 +47,7 @@ After studying this repository, you will understand:
 - Dimensional Modeling concepts.
 - Fact Tables and Dimension Tables.
 - Star Schema and Snowflake Schema for data warehouses.
+- ACID Properties
 
 ---
 
